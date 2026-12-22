@@ -49,11 +49,12 @@ My background gives me strong documentation, pattern recognition, visual reporti
 
 ## 🎓 Certifications and Education
 
-- **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026 ![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
+- **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026
+![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
 
-    👉 [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
+  👉 [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
 
-     ![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
+![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
   
   👉 [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
   
@@ -61,6 +62,18 @@ My background gives me strong documentation, pattern recognition, visual reporti
 
 - **Introduction to Programming in Python**, Ustacky and LSETF, 2021 to 2022
 👉 [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+
+**SIMULATIONS:**
+
+- [Certificate of Completion; Master Card Phishing Email Simulation] – [Forage]    
+👉 [View Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a242dd7847afa3019eb733e_1780766804122_completion_certificate.pdf)
+
+- [Certificate of Completion; DataCom Introduction to Cloud Job Simulation] – [Forage]     
+👉 [View Certificate](https://drive.google.com/file/d/1RMt3T16siFptGsE3X1_0PI1taPe1hFis/view?usp=drivesdk)
+
+- [Certificate of Completion; TATA Cybersecurity Analyst Job Simulation] – [Forage]     
+👉 [View Certificate](https://drive.google.com/file/d/1ATcfAw82LMW0eaSc1-FWDHGFkPGmMego/view?usp=drivesdk)
+
 
 ## 🛠️ Currently Building
 
@@ -194,20 +207,6 @@ My background gives me strong documentation, pattern recognition, visual reporti
 
 --
 
-SIMULATIONS:
-
-- [Certificate of Completion; Master Card Phishing Email Simulation] – [Forage]    
-👉 [View Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a242dd7847afa3019eb733e_1780766804122_completion_certificate.pdf)
-
---
-
-- [Certificate of Completion; DataCom Introduction to Cloud Job Simulation] – [Forage]     
-👉 [View Certificate](https://drive.google.com/file/d/1RMt3T16siFptGsE3X1_0PI1taPe1hFis/view?usp=drivesdk)
-
---
-
-- [Certificate of Completion; TATA Cybersecurity Analyst Job Simulation] – [Forage]     
-👉 [View Certificate](https://drive.google.com/file/d/1ATcfAw82LMW0eaSc1-FWDHGFkPGmMego/view?usp=drivesdk)
 
 ---
 
