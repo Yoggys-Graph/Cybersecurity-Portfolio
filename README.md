@@ -3,44 +3,80 @@
   ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/file_00000000332481f483033f0e6137aa19.png)
 </div>
 
-# 👋 Hi, I'm Oluwadamilare Ojo
+# Oluwadamilare Ojo
 
-<div align="center">
-🎯 Aspiring Cybersecurity Professional | [SOC Analyst / Security Engineer / Cloud Security]  
-📍 Based in [Lagos]  
-📧 Email: [oluwadamilare4jesus@gmail.com]  
-🔗 LinkedIn: [www.linkedin.com/in/oluwadamilare-ojo-b3a8ba194]
-</div>
+## 🎯 Aspiring SOC Analyst
 
----
+Google Cybersecurity Certified | SIEM Alert Triage | Incident Documentation | Linux | Python | SQL
 
-## 🧠 About Me
+Lagos, Nigeria | Open to Intern and Junior roles in SOC, Cybersecurity Analysis, and IT Support, Lagos and Remote
 
-I’m a Cybersecurity Analyst with a background in Computer Science and over a decade of experience in visual design and operations. While my earlier career taught me how to spot subtle visual patterns, manage deadlines under pressure, and communicate complex ideas clearly, I’ve transitioned those strengths into protecting systems—building hands-on experience in SIEM monitoring, phishing analysis, IAM, and incident investigation through 25+ security labs and industry simulations with Mastercard and Tata. I’m looking to join a SOC or security team where I can help detect threats early and translate technical findings into clear action.
-
-I actively practice through labs, CTF challenges, and real-world simulations.
+[LinkedIn](https://www.linkedin.com/in/oluwadamilare-ojo-b3a8ba194) | [Portfolio Website](https://yoggys-graph.github.io/Dre-Portfolio/) | oluwadamilare4jesus@gmail.com
 
 ---
 
-## 🛠️ Skills & Tools
+## 💼 About Me
 
-**Security Tools**
-- Wireshark  
-- Splunk  
-- Nmap
+I am a B.Sc. Computer Science undergraduate at the University of the People and a Google Cybersecurity Professional Certificate holder, transitioning from more than 10 years in graphic design and production management.
 
-**Technologies**
-- Linux (Kali, Ubuntu)  
-- Windows Security  
-- Networking (TCP/IP, DNS, HTTP)
-- GitHub (Action, Workflow)
+My background gives me strong documentation, pattern recognition, visual reporting, and stakeholder communication. I am now applying those strengths to security operations through practical labs in alert triage, phishing analysis, Linux, Python automation, and SQL.
 
-**Programming**
-- Python
-- SQL (MySQL / MariaDB)
-- HTML/CSS
-- JavaScript
-- Java
+## 📂 Featured Projects
+
+| Project | Description | Skills | Type |
+| --- | --- | --- | --- |
+| [SOC Alert Triage: Port Scan](https://github.com/Yoggys-Graph/SOC-Alert-Triage-Port-Scan) | Investigated a P2 port-scanning alert, identified authorized Nessus vulnerability scanning, and documented a benign disposition using the 5 Ws | SIEM triage, MITRE T1046, documentation | TryHackMe lab |
+| [Python IP Allowlist Automation](https://github.com/Yoggys-Graph/Python-IP-Allowlist-Automation) | Automated removal of revoked IP addresses from an allow list file | Python, file handling, access control | Google lab, rebuilt |
+| [Incident Report and Linux Hardening](https://github.com/Yoggys-Graph/Incident-Report-Linux-Hardening) | Analyzed network reconnaissance patterns and Linux hardening controls for firewall and SSH | Linux, UFW, SSH, tcpdump concepts | Course-based, VM rebuild in progress |
+
+## 🔎 Additional Experience
+
+| Experience | Focus |
+| --- | --- |
+| Mastercard Cybersecurity Simulation, Forage | Phishing and social engineering analysis, security awareness |
+| Tata Consultancy Services Simulation, Forage | Identity and Access Management assessment and reporting |
+| Datacom Cloud and DevOps Simulation, Forage | Cloud application registration and CI/CD with GitHub Actions |
+
+## 🔧 Technical Skills
+
+**Security:** SIEM alert triage, incident documentation, phishing analysis, IAM fundamentals, NIST Cybersecurity Framework, MITRE ATT&CK, OWASP Top 10 concepts
+
+**Tools and Systems:** Linux command line, Wireshark and tcpdump concepts, Git, GitHub, GitHub Actions basics, Windows, Linux
+
+**Programming and Data:** Python, intermediate; SQL, intermediate; HTML and CSS, advanced; JavaScript, basic
+
+**Professional Strengths:** Security reporting, executive presentation, production management, remote collaboration, attention to detail
+
+## 🎓 Certifications and Education
+
+- **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026 ![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
+
+    👉 [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
+
+     ![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
+  
+  👉 [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
+  
+- **B.Sc. Computer Science**, in progress, Year 2, University of the People
+
+- **Introduction to Programming in Python**, Ustacky and LSETF, 2021 to 2022
+👉 [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+
+## 🛠️ Currently Building
+
+- Rebuilding the incident report in my own Ubuntu virtual machine with original evidence
+- Developing Splunk fundamentals through a home lab
+- Preparing for CompTIA Security+
+
+---
+
+*All projects are lab, simulation, or course-based unless otherwise stated. No production systems were involved.*
+
+
+
+
+
+
 
 ---
 
@@ -135,27 +171,7 @@ I actively practice through labs, CTF challenges, and real-world simulations.
 
 - [Credly/Google; Google Professional Cybersecurity Certificate] – [Coursera]
 
-   ![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
-
-    👉 [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
-
-     ![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
-  
-  👉 [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
-
-  👉 [View Certificate 1](https://coursera.org/share/89750ee59bc71968018a2d60c2b6242c)
-  
-  👉 [View Certificate 2](https://coursera.org/share/5359a802cfc930024cbdc0ceff40a7b2)
-
-  👉 [View Certificate 3](https://coursera.org/share/ae73730c451c4033255f480c3ec57751)
-
-  👉 [View Certificate 4](https://coursera.org/share/36239fe887b9e5b0d7b8b929a31c3b95)
-
-  👉 [View Certificate 5](https://coursera.org/share/4e7059220addaece3b97ac10ebe94ae9)
-  
-  👉 [View Certificate 6](https://coursera.org/share/5c87c88a543bbd5f5758916f6e68d9e4)
-  
-  👉 [View Certificate 7](https://coursera.org/share/02f6662bcd2b805c479ebc12bd4b1782)
+   
   
   👉 [View Certificate 8](https://coursera.org/share/074236de93f743ef57eb8709ebc95388)
 
@@ -169,8 +185,7 @@ I actively practice through labs, CTF challenges, and real-world simulations.
 
 --
 
-- [Certificate of Completion; Introduction to Programming (Python)] – [Ustacky]    
-👉 [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+
 
 --
 
