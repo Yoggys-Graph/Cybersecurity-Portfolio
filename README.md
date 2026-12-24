@@ -1,4 +1,4 @@
- ![Banner](Cybersecurity-Portfolio/screenshots/banner.png)
+ ![Banner](screenshots/banner.png)
 
 # Oluwadamilare Ojo
 
