@@ -1,15 +1,4 @@
-<div align="center" width="100%">
-  
-  ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/file_00000000332481f483033f0e6137aa19.png)
-</div>
-
-
-### SOC Incident Triage Portfolio
-Four investigations: SYN flood DoS, HTTP malware, DNS/ICMP failure, port scan triage.
-
-[View full investigations](https://github.com/YOUR-USERNAME/SOC-Incident-Triage-Portfolio)
-
-
+ ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/file_00000000332481f483033f0e6137aa19.png)
 
 # Oluwadamilare Ojo
 
@@ -72,30 +61,39 @@ SSH brute force triage in Splunk: alert investigation, IP reputation check, esca
 - **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026
 ![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
 
-  👉 [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
+ [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
 
 ![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
   
-  👉 [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
+ [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
   
 - **B.Sc. Computer Science**, in progress, Year 2, University of the People
 
 - **Introduction to Programming in Python**, Ustacky and LSETF, 2021 to 2022
-👉 [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+ [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+
+***More...***
+
+- ![CompTIA CySA+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260902_080412.jpg)
+
+- ![CompTIA Network+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260917_145241.jpg)
+
+- [Certificate of Completion; Responsive Web Development] – [Coursera]    
+ [View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
 
 **SIMULATIONS:**
 
 - [Certificate of Completion; Master Card Phishing Email Simulation] – [Forage]    
-👉 [View Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a242dd7847afa3019eb733e_1780766804122_completion_certificate.pdf)
+ [View Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a242dd7847afa3019eb733e_1780766804122_completion_certificate.pdf)
 
 - [Certificate of Completion; DataCom Introduction to Cloud Job Simulation] – [Forage]     
-👉 [View Certificate](https://drive.google.com/file/d/1RMt3T16siFptGsE3X1_0PI1taPe1hFis/view?usp=drivesdk)
+ [View Certificate](https://drive.google.com/file/d/1RMt3T16siFptGsE3X1_0PI1taPe1hFis/view?usp=drivesdk)
 
 - [Certificate of Completion; TATA Cybersecurity Analyst Job Simulation] – [Forage]     
-👉 [View Certificate](https://drive.google.com/file/d/1ATcfAw82LMW0eaSc1-FWDHGFkPGmMego/view?usp=drivesdk)
+ [View Certificate](https://drive.google.com/file/d/1ATcfAw82LMW0eaSc1-FWDHGFkPGmMego/view?usp=drivesdk)
 
 
-## 🛠️ Currently Building
+## Currently Building
 
 - Rebuilding the incident report in my own Ubuntu virtual machine with original evidence
 - Developing Splunk fundamentals through a home lab
@@ -110,23 +108,4 @@ SSH brute force triage in Splunk: alert investigation, IP reputation check, esca
 - [SIEM SSH Investigation](https://github.com/YOUR-USERNAME/YOUR-SIEM-REPO-NAME)
 - [Main Cybersecurity Portfolio](https://github.com/YOUR-USERNAME/Cybersecurity-Portfolio)
 
----
-
-## 🎓 Certifications
   
-  👉 [View Certificate 8](https://coursera.org/share/074236de93f743ef57eb8709ebc95388)
-
-
-- ![CompTIA CySA+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260902_080412.jpg)
-
-
-- ![CompTIA Network+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260917_145241.jpg)
-
-
-- [Certificate of Completion; Responsive Web Development] – [Coursera]    
-👉 [View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
-
----
-
-📧 Reach me at: [oluwadamilare4jesus@gmail.com]
-
