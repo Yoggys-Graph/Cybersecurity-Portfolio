@@ -1,4 +1,4 @@
- ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/file_00000000332481f483033f0e6137aa19.png)
+ ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/screenshots/banner.png)
 
 # Oluwadamilare Ojo
 
