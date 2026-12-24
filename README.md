@@ -21,14 +21,49 @@ My background gives me strong documentation, pattern recognition, visual reporti
 ## Featured Projects
 
 ### SOC Incident Triage Portfolio
-Four investigations with Wireshark, tcpdump and SIEM evidence, MITRE ATT&CK mapping and documented verdicts.
+Four incident investigations with Wireshark, tcpdump and SIEM evidence, MITRE ATT&CK mapping and documented verdicts: SYN flood DoS, HTTP malware compromise, DNS/ICMP failure, and port scan triage.
 
-[View investigations](https://github.com/YOUR-USERNAME/SOC-Incident-Triage-Portfolio)
+[View investigations](https://github.com/Yoggys-Graph/SOC-Incident-Triage-Portfolio)
 
-### SIEM Investigation
-SSH brute force triage in Splunk: alert investigation, IP reputation check, escalation and firewall block.
+### SOC Alert Triage: IP Blocklist
+Splunk SIEM investigation of a critical SSH login: alert triage, IP reputation check, escalation, and firewall blocklist action.
 
-[View SIEM repo](https://github.com/YOUR-USERNAME/YOUR-SIEM-REPO-NAME)
+[View project](https://github.com/Yoggys-Graph/SOC-Alert-Triage-IP-Blocklist)
+
+### Tcpdump Network Incident Investigation
+Packet-level incident analysis with tcpdump: DNS, ICMP, TCP flags and HTTP traffic used to determine root cause and impact.
+
+[View project](https://github.com/Yoggys-Graph/Tcpdump-Network-Incident-Investigation)
+
+### Phishing Email Analysis
+Phishing email investigation: sender and header analysis, malicious indicators, user impact and recommended response.
+
+[View project](https://github.com/Yoggys-Graph/Phishing-Email-Analysis)
+
+### Python IP Allowlist Automation
+Python script that removes revoked employee IP addresses from a restricted subnetwork allow list, supporting least-privilege access control.
+
+[View project](https://github.com/Yoggys-Graph/Python-IP-Allowlist-Automation)
+
+### Linux File Permissions and Authorization
+Linux user and group permission audit: identifying overly permissive access and applying least-privilege file permissions.
+
+[View project](https://github.com/Yoggys-Graph/Linux-File-Permissions-Authorization)
+
+### IAM Implementation Plan
+Identity and access management plan from a TCS simulation: user roles, access controls and implementation steps.
+
+[View project](https://github.com/Yoggys-Graph/IAM-Implementation-Plan-TCS-Simulation)
+
+### Penetration Testing Stages
+TryHackMe lab documenting the penetration testing lifecycle: reconnaissance, scanning, exploitation concepts and reporting.
+
+[View project](https://github.com/Yoggys-Graph/Penetration-Testing-Stages-TryHackMe)
+
+### Governance, Regulations and GRC
+TryHackMe lab on governance, risk and compliance: security regulations, frameworks and organisational controls.
+
+[View project](https://github.com/Yoggys-Graph/Governance-Regulations-GRC-TryHackMe)
 
 ## Additional Experience
 
@@ -51,27 +86,26 @@ SSH brute force triage in Splunk: alert investigation, IP reputation check, esca
 ## Certifications and Education
 
 - **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026
-![View Certificate Credly](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261125_142802.jpg)
 
- [View Certificate Credly](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
-
-![View Certificate 9](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20261123_181854.jpg)
+[View Credly Certificate](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
   
- [View Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
+[View Google Cybersecurity Professional Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
   
 - **B.Sc. Computer Science**, in progress, Year 2, University of the People
 
 - **Introduction to Programming in Python**, Ustacky and LSETF, 2021 to 2022
- [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+
+[View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
 
 ***More...***
 
-- ![CompTIA CySA+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260902_080412.jpg)
+![CompTIA CySA+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260902_080412.jpg)
 
-- ![CompTIA Network+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260917_145241.jpg)
+![CompTIA Network+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260917_145241.jpg)
 
-- [Certificate of Completion; Responsive Web Development] – [Coursera]    
- [View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
+[Certificate of Completion; Responsive Web Development] – [Coursera]    
+
+[View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
 
 **SIMULATIONS:**
 
