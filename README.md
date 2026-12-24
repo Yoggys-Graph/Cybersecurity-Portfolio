@@ -86,38 +86,32 @@ TryHackMe lab on governance, risk and compliance: security regulations, framewor
 ## Certifications and Education
 
 - **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026
-
-[View Credly Certificate](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
-  
-[View Google Cybersecurity Professional Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
+  [View Credly Certificate](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
+  [View Google Cybersecurity Professional Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
   
 - **B.Sc. Computer Science**, in progress, Year 2, University of the People
 
 - **Introduction to Programming in Python**, Ustacky and LSETF, 2021 to 2022
-
-[View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
+  [View Certificate](https://drive.google.com/file/d/1FjXLmTG00jVr8BMejV9mkmuG6SlLRfj3/view?usp=drivesdk)
 
 ***More...***
 
-![CompTIA CySA+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260902_080412.jpg)
+- CompTIA CySA+ (Cert Prep), LinkedIn Learning
+- CompTIA Network+ (Cert Prep), LinkedIn Learning
 
-![CompTIA Network+ (Cert Prep) certificate](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/IMG_20260917_145241.jpg)
-
-[Certificate of Completion; Responsive Web Development] – [Coursera]    
-
-[View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
+- Certificate of Completion; Responsive Web Development – Coursera
+  [View Certificate](https://coursera.org/share/d4ef2988355716325b8bfea82f0377d9)
 
 **SIMULATIONS:**
 
-- [Certificate of Completion; Master Card Phishing Email Simulation] – [Forage]    
+- Certificate of Completion; Master Card Phishing Email Simulation – Forage  
  [View Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a242dd7847afa3019eb733e_1780766804122_completion_certificate.pdf)
 
-- [Certificate of Completion; DataCom Introduction to Cloud Job Simulation] – [Forage]     
+- Certificate of Completion; DataCom Introduction to Cloud Job Simulation – Forage
  [View Certificate](https://drive.google.com/file/d/1RMt3T16siFptGsE3X1_0PI1taPe1hFis/view?usp=drivesdk)
 
-- [Certificate of Completion; TATA Cybersecurity Analyst Job Simulation] – [Forage]     
+- Certificate of Completion; TATA Cybersecurity Analyst Job Simulation – Forage
  [View Certificate](https://drive.google.com/file/d/1ATcfAw82LMW0eaSc1-FWDHGFkPGmMego/view?usp=drivesdk)
-
 
 ## Currently Building
 
@@ -128,10 +122,3 @@ TryHackMe lab on governance, risk and compliance: security regulations, framewor
 ---
 
 *All projects are lab, simulation, or course-based unless otherwise stated. No production systems were involved.*
-
-## Related Work
-
-- [SIEM SSH Investigation](https://github.com/YOUR-USERNAME/YOUR-SIEM-REPO-NAME)
-- [Main Cybersecurity Portfolio](https://github.com/YOUR-USERNAME/Cybersecurity-Portfolio)
-
-  
