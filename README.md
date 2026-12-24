@@ -1,6 +1,8 @@
 # Oluwadamilare Ojo
 
-## Aspiring SOC Analyst ![Banner](screenshots/banner.png)
+## Aspiring SOC Analyst
+
+![Banner](screenshots/banner.png)
 
 Google Cybersecurity Certified | SIEM Alert Triage | Incident Documentation | Linux | Python | SQL
 
