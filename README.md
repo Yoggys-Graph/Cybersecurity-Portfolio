@@ -3,6 +3,14 @@
   ![Banner](https://github.com/Yoggys-Graph/Cybersecurity-Portfolio/blob/main/file_00000000332481f483033f0e6137aa19.png)
 </div>
 
+
+### SOC Incident Triage Portfolio
+Four investigations: SYN flood DoS, HTTP malware, DNS/ICMP failure, port scan triage.
+
+[View full investigations](https://github.com/YOUR-USERNAME/SOC-Incident-Triage-Portfolio)
+
+
+
 # Oluwadamilare Ojo
 
 ## 🎯 Aspiring SOC Analyst
