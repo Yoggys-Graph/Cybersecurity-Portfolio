@@ -1,8 +1,6 @@
- ![Banner](screenshots/banner.png)
-
 # Oluwadamilare Ojo
 
-## Aspiring SOC Analyst
+## Aspiring SOC Analyst ![Banner](screenshots/banner.png)
 
 Google Cybersecurity Certified | SIEM Alert Triage | Incident Documentation | Linux | Python | SQL
 
@@ -17,14 +15,6 @@ Lagos, Nigeria | Open to Intern and Junior roles in SOC, Cybersecurity Analysis,
 I am a B.Sc. Computer Science undergraduate at the University of the People and a Google Cybersecurity Professional Certificate holder, transitioning from more than 10 years in graphic design and production management.
 
 My background gives me strong documentation, pattern recognition, visual reporting, and stakeholder communication. I am now applying those strengths to security operations through practical labs in alert triage, phishing analysis, Linux, Python automation, and SQL.
-
-## Featured Projects
-
-| Project | Description | Skills | Type |
-| --- | --- | --- | --- |
-| [SOC Alert Triage: Port Scan](https://github.com/Yoggys-Graph/SOC-Alert-Triage-Port-Scan) | Investigated a P2 port-scanning alert, identified authorized Nessus vulnerability scanning, and documented a benign disposition using the 5 Ws | SIEM triage, MITRE T1046, documentation | TryHackMe lab |
-| [Python IP Allowlist Automation](https://github.com/Yoggys-Graph/Python-IP-Allowlist-Automation) | Automated removal of revoked IP addresses from an allow list file | Python, file handling, access control | Google lab, rebuilt |
-| [Incident Report and Linux Hardening](https://github.com/Yoggys-Graph/Incident-Report-Linux-Hardening) | Analyzed network reconnaissance patterns and Linux hardening controls for firewall and SSH | Linux, UFW, SSH, tcpdump concepts | Course-based, VM rebuild in progress |
 
 ## Featured Projects
 
