@@ -87,7 +87,7 @@ TryHackMe lab on governance, risk and compliance: security regulations, framewor
 
 - **Google Cybersecurity Professional Certificate**, Google and Coursera, November 2026
   [View Credly Certificate](https://www.credly.com/badges/4db85a7f-d290-4c96-9f6e-25fac8d24375)
-  [View Google Cybersecurity Professional Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
+ | [View Google Cybersecurity Professional Certificate 9](https://coursera.org/share/caff779efc6fef852f3ea28d33ea8b63)
   
 - **B.Sc. Computer Science**, in progress, Year 2, University of the People
 
