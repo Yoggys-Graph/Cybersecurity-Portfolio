@@ -21,7 +21,7 @@ My background gives me strong documentation, pattern recognition, visual reporti
 ## Featured Projects
 
 ### FileWatch File Integrity Monitor
-
+Python file integrity monitor that hashes files with SHA-256, builds a trusted baseline, and logs alerts when files are created, modified, or deleted.
 
 [View project](https://github.com/Yoggys-Graph/FileWatch-File-Integrity-Monitor.git)
 
