@@ -20,6 +20,12 @@ My background gives me strong documentation, pattern recognition, visual reporti
 
 ## Featured Projects
 
+### FileWatch File Integrity Monitor
+
+
+[View project](https://github.com/Yoggys-Graph/FileWatch-File-Integrity-Monitor.git)
+
+
 ### SOC Incident Triage Portfolio
 Four incident investigations with Wireshark, tcpdump and SIEM evidence, MITRE ATT&CK mapping and documented verdicts: SYN flood DoS, HTTP malware compromise, DNS/ICMP failure, and port scan triage.
 
